@@ -1,0 +1,26 @@
+{
+  "name": "MRS-J 2026 요코하마 실시간 스케줄 플래너",
+  "short_name": "MRS-J 2026",
+  "description": "제36회 일본재료연구학회 학술심포지엄 (MRS-J 2026) 요코하마 실시간 일정·지도·학회 준비 플래너",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f8fafc",
+  "theme_color": "#2563eb",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232563eb'/%3E%3Cpath d='M7 23V9h3l6 8 6-8h3v14h-4v-8l-5 7-5-7v8z' fill='%23fff'/%3E%3C/svg%3E",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

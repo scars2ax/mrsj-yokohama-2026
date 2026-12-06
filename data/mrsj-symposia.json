@@ -1,0 +1,1463 @@
+{
+  "updatedAt": "2026-12-03T06:10:41Z",
+  "conference": "The 36th Annual Meeting of MRS-J (2026)",
+  "sourceUrl": "https://www.mrs-j.org/meeting2026/en/prg.php",
+  "specialEvents": [
+    {
+      "id": "sp-1",
+      "type": "tutorial",
+      "title": "Inside Nature Portfolio: What Editors Look for in Research Papers and Tips for Scientific Writing and Publishing",
+      "titleKo": "Nature 편집자가 보는 논문의 기준과 과학 논문 작성·출판 요령",
+      "speaker": "Natalie Lok Kwan Li, PhD, Senior Editor, Nature",
+      "day": "2026-12-07",
+      "startTime": "10:30",
+      "endTime": "11:15",
+      "venueName": "Industry & Trade Center 9F Symposia",
+      "venueId": "venue-itc"
+    },
+    {
+      "id": "sp-2",
+      "type": "tutorial",
+      "title": "Responsible Manuscript Preparation in the Age of Generative AI: A Practical Guide for Researchers",
+      "titleKo": "생성형 AI 시대의 책임 있는 논문 작성 실전 안내",
+      "speaker": "Geraldine Echue, PhD, Deputy Editor, Wiley Publishing Japan",
+      "day": "2026-12-07",
+      "startTime": "11:15",
+      "endTime": "12:00",
+      "venueName": "Industry & Trade Center 9F Symposia",
+      "venueId": "venue-itc"
+    },
+    {
+      "id": "pl-1",
+      "type": "plenary",
+      "title": "MOFs Unlocking the Chemistry of Space: Understanding Adsorption through Dynamics and Designing Functional Materials",
+      "titleKo": "MOF가 여는 공간의 화학: 동역학으로 이해하는 흡착과 기능성 재료 설계",
+      "speaker": "Hirotoshi Sakamoto, Kyoto University",
+      "day": "2026-12-08",
+      "startTime": "11:00",
+      "endTime": "12:00",
+      "venueName": "Industry & Trade Center 9F Symposia",
+      "venueId": "venue-itc"
+    },
+    {
+      "id": "pl-2",
+      "type": "plenary",
+      "title": "Electrochemistry and Battery Science of Group 1 Elements",
+      "titleKo": "1족 원소의 전기화학과 전지 과학",
+      "speaker": "Shinichi Komaba, Tokyo University of Science",
+      "day": "2026-12-09",
+      "startTime": "11:00",
+      "endTime": "12:00",
+      "venueName": "Industry & Trade Center 9F Symposia",
+      "venueId": "venue-itc"
+    }
+  ],
+  "symposia": [
+    {
+      "code": "A-1",
+      "track": "A",
+      "trackName": "Computational Science, Analysis, and Fundamentals",
+      "title": "Creation and characterization of advanced materials through computer simulations",
+      "titleKo": "컴퓨터 시뮬레이션을 통한 첨단 소재의 창출과 특성 평가",
+      "keywords": [
+        "computer simulation",
+        "first-principles calculation",
+        "materials informatics",
+        "machine learning"
+      ],
+      "sessions": [
+        {
+          "day": "2026-12-07",
+          "startTime": "09:00",
+          "endTime": "11:00",
+          "format": "oral",
+          "room": "B102 (B1F)",
+          "venueName": "Industry & Trade Center",
+          "coordinates": {
+            "lat": 35.447016,
+            "lng": 139.645698
+          }
+        },
+        {
+          "day": "2026-12-07",
+          "startTime": "13:00",
+          "endTime": "15:30",
+          "format": "oral",
+          "room": "Room 1",
+          "venueName": "Y-Port Memorial Hall",
+          "coordinates": {
+            "lat": 35.447648,
+            "lng": 139.641359
+          }
+        },
+        {
+          "day": "2026-12-07",
+          "startTime": "15:30",
+          "endTime": "17:30",
+          "format": "poster",
+          "room": "1F MARINERIA",
+          "venueName": "Industry & Trade Center",
+          "coordinates": {
+            "lat": 35.447016,
+            "lng": 139.645698
+          }
+        },
+        {
+          "day": "2026-12-08",
+          "startTime": "09:00",
+          "endTime": "11:00",
+          "format": "oral",
+          "room": "Room 1",
+          "venueName": "Y-Port Memorial Hall",
+          "coordinates": {
+            "lat": 35.447648,
+            "lng": 139.641359
+          }
+        },
+        {
+          "day": "2026-12-08",
+          "startTime": "13:00",
+          "endTime": "15:15",
+          "format": "oral",
+          "room": "Room 1",
+          "venueName": "Y-Port Memorial Hall",
+          "coordinates": {
+            "lat": 35.447648,
+            "lng": 139.641359
+          }
+        },
+        {
+          "day": "2026-12-08",
+          "startTime": "15:30",
+          "endTime": "17:45",
+          "format": "oral",
+          "room": "Room 1",
+          "venueName": "Y-Port Memorial Hall",
+          "coordinates": {
+            "lat": 35.447648,
+            "lng": 139.641359
+          }
+        }
+      ]
+    },
+    {
+      "code": "A-2",
+      "track": "A",
+      "trackName": "Computational Science, Analysis, and Fundamentals",
+      "title": "Advanced Characterization, Computation, and Extreme Conditions for Discovery and Functional Exploration of Transition-Metal Compounds",
+      "titleKo": "전이금속 화합물의 탐색과 기능 규명을 위한 첨단 분석·계산·극한환경",
+      "keywords": [
+        "transition-metal compounds",
+        "advanced characterization",
+        "computation",
+        "extreme conditions"
+      ],
+      "sessions": [
+        {
+          "day": "2026-12-07",
+          "startTime": "13:00",
+          "endTime": "15:00",
+          "format": "oral",
+          "room": "B102 (B1F)",
+          "venueName": "Industry & Trade Center",
+          "coordinates": {
+            "lat": 35.447016,
+            "lng": 139.645698
+          }
+        },
+        {
+          "day": "2026-12-07",
+          "startTime": "15:30",
+          "endTime": "17:30",
+          "format": "oral",
+          "room": "B102 (B1F)",
+          "venueName": "Industry & Trade Center",
+          "coordinates": {
+            "lat": 35.447016,
+            "lng": 139.645698
+          }
+        },
+        {
+          "day": "2026-12-08",
+          "startTime": "09:00",
+          "endTime": "11:00",
+          "format": "oral",
+          "room": "B102 (B1F)",
+          "venueName": "Industry & Trade Center",
+          "coordinates": {
+            "lat": 35.447016,
+            "lng": 139.645698
+          }
+        },
+        {
+          "day": "2026-12-08",
+          "startTime": "13:00",
+          "endTime": "15:00",
+          "format": "oral",
+          "room": "B102 (B1F)",
+          "venueName": "Industry & Trade Center",
+          "coordinates": {
+            "lat": 35.447016,
+            "lng": 139.645698
+          }
+        },
+        {
+          "day": "2026-12-08",
+          "startTime": "15:30",
+          "endTime": "17:30",
+          "format": "poster",
+          "room": "1F MARINERIA",
+          "venueName": "Industry & Trade Center",
+          "coordinates": {
+            "lat": 35.447016,
+            "lng": 139.645698
+          }
+        }
+      ]
+    },
+    {
+      "code": "A-3",
+      "track": "A",
+      "trackName": "Computational Science, Analysis, and Fundamentals",
+      "title": "Functional Ceramics: Synthesis, Characterization, and Applications",
+      "titleKo": "기능성 세라믹스: 합성, 특성 평가 및 응용",
+      "keywords": [
+        "functional ceramics",
+        "thin films",
+        "synthesis",
+        "catalysis",
+        "energy materials"
+      ],
+      "sessions": [
+        {
+          "day": "2026-12-07",
+          "startTime": "09:00",
+          "endTime": "11:00",
+          "format": "oral",
+          "room": "Room 101",
+          "venueName": "Kyosai Kaikan",
+          "coordinates": {
+            "lat": 35.449408,
+            "lng": 139.639124
+          }
+        },
+        {
+          "day": "2026-12-07",
+          "startTime": "13:00",
+          "endTime": "15:00",
+          "format": "oral",
+          "room": "Hall",
+          "venueName": "Y-Port Memorial Hall",
+          "coordinates": {
+            "lat": 35.447648,
+            "lng": 139.641359
+          }
+        },
+        {
+          "day": "2026-12-07",
+          "startTime": "15:30",
+          "endTime": "17:30",
+          "format": "oral",
+          "room": "Hall",
+          "venueName": "Y-Port Memorial Hall",
+          "coordinates": {
+            "lat": 35.447648,
+            "lng": 139.641359
+          }
+        },
+        {
+          "day": "2026-12-07",
+          "startTime": "17:30",
+          "endTime": "19:30",
+          "format": "poster",
+          "room": "1F MARINERIA",
+          "venueName": "Industry & Trade Center",
+          "coordinates": {
+            "lat": 35.447016,
+            "lng": 139.645698
+          }
+        },
+        {
+          "day": "2026-12-08",
+          "startTime": "09:00",
+          "endTime": "11:00",
+          "format": "oral",
+          "room": "Hall",
+          "venueName": "Y-Port Memorial Hall",
+          "coordinates": {
+            "lat": 35.447648,
+            "lng": 139.641359
+          }
+        },
+        {
+          "day": "2026-12-08",
+          "startTime": "13:00",
+          "endTime": "15:00",
+          "format": "oral",
+          "room": "Hall",
+          "venueName": "Y-Port Memorial Hall",
+          "coordinates": {
+            "lat": 35.447648,
+            "lng": 139.641359
+          }
+        },
+        {
+          "day": "2026-12-08",
+          "startTime": "15:30",
+          "endTime": "17:30",
+          "format": "oral",
+          "room": "Hall",
+          "venueName": "Y-Port Memorial Hall",
+          "coordinates": {
+            "lat": 35.447648,
+            "lng": 139.641359
+          }
+        },
+        {
+          "day": "2026-12-08",
+          "startTime": "17:30",
+          "endTime": "19:30",
+          "format": "poster",
+          "room": "1F MARINERIA",
+          "venueName": "Industry & Trade Center",
+          "coordinates": {
+            "lat": 35.447016,
+            "lng": 139.645698
+          }
+        },
+        {
+          "day": "2026-12-09",
+          "startTime": "09:00",
+          "endTime": "11:00",
+          "format": "oral",
+          "room": "Room 101",
+          "venueName": "Kyosai Kaikan",
+          "coordinates": {
+            "lat": 35.449408,
+            "lng": 139.639124
+          }
+        }
+      ]
+    },
+    {
+      "code": "A-4",
+      "track": "A",
+      "trackName": "Computational Science, Analysis, and Fundamentals",
+      "title": "Advances in Materials Innovation Utilizing Ion Beam Techniques",
+      "titleKo": "이온빔 기술을 활용한 소재 혁신의 진전",
+      "keywords": [
+        "ion beam",
+        "materials modification",
+        "ion beam analysis"
+      ],
+      "sessions": [
+        {
+          "day": "2026-12-08",
+          "startTime": "09:00",
+          "endTime": "11:00",
+          "format": "oral",
+          "room": "Room 601",
+          "venueName": "Kyosai Kaikan",
+          "coordinates": {
+            "lat": 35.449408,
+            "lng": 139.639124
+          }
+        },
+        {
+          "day": "2026-12-08",
+          "startTime": "13:00",
+          "endTime": "15:00",
+          "format": "oral",
+          "room": "Room 601",
+          "venueName": "Kyosai Kaikan",
+          "coordinates": {
+            "lat": 35.449408,
+            "lng": 139.639124
+          }
+        },
+        {
+          "day": "2026-12-08",
+          "startTime": "15:30",
+          "endTime": "17:30",
+          "format": "poster",
+          "room": "1F MARINERIA",
+          "venueName": "Industry & Trade Center",
+          "coordinates": {
+            "lat": 35.447016,
+            "lng": 139.645698
+          }
+        },
+        {
+          "day": "2026-12-09",
+          "startTime": "09:00",
+          "endTime": "11:00",
+          "format": "oral",
+          "room": "Room 601",
+          "venueName": "Kyosai Kaikan",
+          "coordinates": {
+            "lat": 35.449408,
+            "lng": 139.639124
+          }
+        }
+      ]
+    },
+    {
+      "code": "B-1",
+      "track": "B",
+      "trackName": "Energy, Environment, and Circular Materials",
+      "title": "Hydrogenomics",
+      "titleKo": "하이드로제노믹스(수소 과학)",
+      "keywords": [
+        "hydrogen",
+        "hydrogenomics",
+        "hydrides"
+      ],
+      "sessions": [
+        {
+          "day": "2026-12-08",
+          "startTime": "13:00",
+          "endTime": "15:00",
+          "format": "oral",
+          "room": "302 (3F)",
+          "venueName": "Industry & Trade Center",
+          "coordinates": {
+            "lat": 35.447016,
+            "lng": 139.645698
+          }
+        },
+        {
+          "day": "2026-12-08",
+          "startTime": "15:30",
+          "endTime": "17:30",
+          "format": "oral",
+          "room": "302 (3F)",
+          "venueName": "Industry & Trade Center",
+          "coordinates": {
+            "lat": 35.447016,
+            "lng": 139.645698
+          }
+        },
+        {
+          "day": "2026-12-08",
+          "startTime": "17:30",
+          "endTime": "19:30",
+          "format": "poster",
+          "room": "1F MARINERIA",
+          "venueName": "Industry & Trade Center",
+          "coordinates": {
+            "lat": 35.447016,
+            "lng": 139.645698
+          }
+        }
+      ]
+    },
+    {
+      "code": "B-2",
+      "track": "B",
+      "trackName": "Energy, Environment, and Circular Materials",
+      "title": "Plasma Material Circulation: Novel Circulation Processes Enabled by Nonequilibrium Reaction Fields",
+      "titleKo": "플라즈마 물질순환: 비평형 반응장이 여는 새로운 순환 공정",
+      "keywords": [
+        "plasma",
+        "material circulation",
+        "nonequilibrium reaction field",
+        "recycling"
+      ],
+      "sessions": [
+        {
+          "day": "2026-12-07",
+          "startTime": "09:00",
+          "endTime": "11:00",
+          "format": "oral",
+          "room": "Room 403",
+          "venueName": "Kyosai Kaikan",
+          "coordinates": {
+            "lat": 35.449408,
+            "lng": 139.639124
+          }
+        },
+        {
+          "day": "2026-12-07",
+          "startTime": "13:00",
+          "endTime": "15:00",
+          "format": "oral",
+          "room": "Room 403",
+          "venueName": "Kyosai Kaikan",
+          "coordinates": {
+            "lat": 35.449408,
+            "lng": 139.639124
+          }
+        },
+        {
+          "day": "2026-12-07",
+          "startTime": "15:30",
+          "endTime": "17:30",
+          "format": "oral",
+          "room": "Room 403",
+          "venueName": "Kyosai Kaikan",
+          "coordinates": {
+            "lat": 35.449408,
+            "lng": 139.639124
+          }
+        },
+        {
+          "day": "2026-12-07",
+          "startTime": "17:30",
+          "endTime": "19:30",
+          "format": "poster",
+          "room": "1F MARINERIA",
+          "venueName": "Industry & Trade Center",
+          "coordinates": {
+            "lat": 35.447016,
+            "lng": 139.645698
+          }
+        }
+      ]
+    },
+    {
+      "code": "B-3",
+      "track": "B",
+      "trackName": "Energy, Environment, and Circular Materials",
+      "title": "Isotope Separation Enabling Fusion Energy: Advances in Materials and Processes",
+      "titleKo": "핵융합 에너지를 위한 동위원소 분리: 소재와 공정의 진전",
+      "keywords": [
+        "isotope separation",
+        "fusion energy",
+        "separation materials",
+        "processes"
+      ],
+      "sessions": [
+        {
+          "day": "2026-12-07",
+          "startTime": "09:00",
+          "endTime": "11:00",
+          "format": "oral",
+          "room": "5F",
+          "venueName": "Hatoba Kaikan",
+          "coordinates": {
+            "lat": 35.448433,
+            "lng": 139.64476
+          }
+        },
+        {
+          "day": "2026-12-07",
+          "startTime": "13:00",
+          "endTime": "15:00",
+          "format": "oral",
+          "room": "5F",
+          "venueName": "Hatoba Kaikan",
+          "coordinates": {
+            "lat": 35.448433,
+            "lng": 139.64476
+          }
+        },
+        {
+          "day": "2026-12-07",
+          "startTime": "15:10",
+          "endTime": "17:30",
+          "format": "oral",
+          "room": "5F",
+          "venueName": "Hatoba Kaikan",
+          "coordinates": {
+            "lat": 35.448433,
+            "lng": 139.64476
+          }
+        },
+        {
+          "day": "2026-12-07",
+          "startTime": "17:30",
+          "endTime": "19:30",
+          "format": "poster",
+          "room": "1F MARINERIA",
+          "venueName": "Industry & Trade Center",
+          "coordinates": {
+            "lat": 35.447016,
+            "lng": 139.645698
+          }
+        }
+      ]
+    },
+    {
+      "code": "B-4",
+      "track": "B",
+      "trackName": "Energy, Environment, and Circular Materials",
+      "title": "Eco Product Session",
+      "titleKo": "에코 프로덕트 세션",
+      "keywords": [
+        "eco products",
+        "sustainability",
+        "environmental materials"
+      ],
+      "sessions": [
+        {
+          "day": "2026-12-08",
+          "startTime": "09:00",
+          "endTime": "11:00",
+          "format": "oral",
+          "room": "Room 7",
+          "venueName": "Y-Port Memorial Hall",
+          "coordinates": {
+            "lat": 35.447648,
+            "lng": 139.641359
+          }
+        },
+        {
+          "day": "2026-12-08",
+          "startTime": "13:00",
+          "endTime": "15:00",
+          "format": "oral",
+          "room": "Room 7",
+          "venueName": "Y-Port Memorial Hall",
+          "coordinates": {
+            "lat": 35.447648,
+            "lng": 139.641359
+          }
+        },
+        {
+          "day": "2026-12-08",
+          "startTime": "15:30",
+          "endTime": "17:30",
+          "format": "oral",
+          "room": "Room 7",
+          "venueName": "Y-Port Memorial Hall",
+          "coordinates": {
+            "lat": 35.447648,
+            "lng": 139.641359
+          }
+        },
+        {
+          "day": "2026-12-08",
+          "startTime": "17:30",
+          "endTime": "19:30",
+          "format": "poster",
+          "room": "1F MARINERIA",
+          "venueName": "Industry & Trade Center",
+          "coordinates": {
+            "lat": 35.447016,
+            "lng": 139.645698
+          }
+        }
+      ]
+    },
+    {
+      "code": "C-1",
+      "track": "C",
+      "trackName": "Nano, Interfaces, and Soft Materials",
+      "title": "Self-Assembled Materials and Their Functions XX",
+      "titleKo": "자기조립 재료와 그 기능 XX",
+      "keywords": [
+        "self-assembly",
+        "supramolecular materials",
+        "functional materials"
+      ],
+      "sessions": [
+        {
+          "day": "2026-12-07",
+          "startTime": "13:00",
+          "endTime": "15:00",
+          "format": "oral",
+          "room": "Room 6",
+          "venueName": "Y-Port Memorial Hall",
+          "coordinates": {
+            "lat": 35.447648,
+            "lng": 139.641359
+          }
+        },
+        {
+          "day": "2026-12-07",
+          "startTime": "15:30",
+          "endTime": "17:30",
+          "format": "oral",
+          "room": "Room 6",
+          "venueName": "Y-Port Memorial Hall",
+          "coordinates": {
+            "lat": 35.447648,
+            "lng": 139.641359
+          }
+        },
+        {
+          "day": "2026-12-08",
+          "startTime": "09:00",
+          "endTime": "11:00",
+          "format": "poster",
+          "room": "1F MARINERIA",
+          "venueName": "Industry & Trade Center",
+          "coordinates": {
+            "lat": 35.447016,
+            "lng": 139.645698
+          }
+        },
+        {
+          "day": "2026-12-08",
+          "startTime": "13:00",
+          "endTime": "15:00",
+          "format": "oral",
+          "room": "4F",
+          "venueName": "Hatoba Kaikan",
+          "coordinates": {
+            "lat": 35.448433,
+            "lng": 139.64476
+          }
+        }
+      ]
+    },
+    {
+      "code": "C-2",
+      "track": "C",
+      "trackName": "Nano, Interfaces, and Soft Materials",
+      "title": "Frontier of Smart-interfaces",
+      "titleKo": "스마트 계면의 최전선",
+      "keywords": [
+        "smart interfaces",
+        "surfaces",
+        "interface functions"
+      ],
+      "sessions": [
+        {
+          "day": "2026-12-08",
+          "startTime": "09:00",
+          "endTime": "11:00",
+          "format": "oral",
+          "room": "Room 6",
+          "venueName": "Y-Port Memorial Hall",
+          "coordinates": {
+            "lat": 35.447648,
+            "lng": 139.641359
+          }
+        },
+        {
+          "day": "2026-12-08",
+          "startTime": "13:00",
+          "endTime": "15:30",
+          "format": "oral",
+          "room": "Room 6",
+          "venueName": "Y-Port Memorial Hall",
+          "coordinates": {
+            "lat": 35.447648,
+            "lng": 139.641359
+          }
+        },
+        {
+          "day": "2026-12-08",
+          "startTime": "15:30",
+          "endTime": "17:30",
+          "format": "oral",
+          "room": "Room 6",
+          "venueName": "Y-Port Memorial Hall",
+          "coordinates": {
+            "lat": 35.447648,
+            "lng": 139.641359
+          }
+        },
+        {
+          "day": "2026-12-09",
+          "startTime": "09:00",
+          "endTime": "11:00",
+          "format": "poster",
+          "room": "1F MARINERIA",
+          "venueName": "Industry & Trade Center",
+          "coordinates": {
+            "lat": 35.447016,
+            "lng": 139.645698
+          }
+        },
+        {
+          "day": "2026-12-09",
+          "startTime": "13:00",
+          "endTime": "15:30",
+          "format": "oral",
+          "room": "Room 101",
+          "venueName": "Kyosai Kaikan",
+          "coordinates": {
+            "lat": 35.449408,
+            "lng": 139.639124
+          }
+        },
+        {
+          "day": "2026-12-09",
+          "startTime": "15:30",
+          "endTime": "17:30",
+          "format": "oral",
+          "room": "Room 101",
+          "venueName": "Kyosai Kaikan",
+          "coordinates": {
+            "lat": 35.449408,
+            "lng": 139.639124
+          }
+        }
+      ]
+    },
+    {
+      "code": "C-3",
+      "track": "C",
+      "trackName": "Nano, Interfaces, and Soft Materials",
+      "title": "Soft Materials Science",
+      "titleKo": "소프트 머티리얼 과학",
+      "keywords": [
+        "soft matter",
+        "polymers",
+        "gels"
+      ],
+      "sessions": [
+        {
+          "day": "2026-12-08",
+          "startTime": "17:30",
+          "endTime": "19:30",
+          "format": "poster",
+          "room": "1F MARINERIA",
+          "venueName": "Industry & Trade Center",
+          "coordinates": {
+            "lat": 35.447016,
+            "lng": 139.645698
+          }
+        },
+        {
+          "day": "2026-12-09",
+          "startTime": "09:00",
+          "endTime": "11:00",
+          "format": "oral",
+          "room": "Room 403",
+          "venueName": "Kyosai Kaikan",
+          "coordinates": {
+            "lat": 35.449408,
+            "lng": 139.639124
+          }
+        },
+        {
+          "day": "2026-12-09",
+          "startTime": "13:00",
+          "endTime": "15:00",
+          "format": "oral",
+          "room": "Room 403",
+          "venueName": "Kyosai Kaikan",
+          "coordinates": {
+            "lat": 35.449408,
+            "lng": 139.639124
+          }
+        }
+      ]
+    },
+    {
+      "code": "C-4",
+      "track": "C",
+      "trackName": "Nano, Interfaces, and Soft Materials",
+      "title": "Functions and applications of nanocarbon materials",
+      "titleKo": "나노카본 재료의 기능과 응용",
+      "keywords": [
+        "nanocarbon",
+        "graphene",
+        "carbon nanotubes"
+      ],
+      "sessions": [
+        {
+          "day": "2026-12-08",
+          "startTime": "09:00",
+          "endTime": "11:00",
+          "format": "oral",
+          "room": "Room 403",
+          "venueName": "Kyosai Kaikan",
+          "coordinates": {
+            "lat": 35.449408,
+            "lng": 139.639124
+          }
+        },
+        {
+          "day": "2026-12-08",
+          "startTime": "13:00",
+          "endTime": "15:00",
+          "format": "oral",
+          "room": "Room 403",
+          "venueName": "Kyosai Kaikan",
+          "coordinates": {
+            "lat": 35.449408,
+            "lng": 139.639124
+          }
+        },
+        {
+          "day": "2026-12-08",
+          "startTime": "15:20",
+          "endTime": "17:20",
+          "format": "oral",
+          "room": "Room 403",
+          "venueName": "Kyosai Kaikan",
+          "coordinates": {
+            "lat": 35.449408,
+            "lng": 139.639124
+          }
+        },
+        {
+          "day": "2026-12-08",
+          "startTime": "17:30",
+          "endTime": "19:30",
+          "format": "poster",
+          "room": "1F MARINERIA",
+          "venueName": "Industry & Trade Center",
+          "coordinates": {
+            "lat": 35.447016,
+            "lng": 139.645698
+          }
+        }
+      ]
+    },
+    {
+      "code": "D-1",
+      "track": "D",
+      "trackName": "Biotechnology, Medicine, and Wearable Devices",
+      "title": "Plasma Lifesciences",
+      "titleKo": "플라즈마 생명과학",
+      "keywords": [
+        "plasma",
+        "life sciences",
+        "plasma medicine",
+        "plasma agriculture"
+      ],
+      "sessions": [
+        {
+          "day": "2026-12-08",
+          "startTime": "15:30",
+          "endTime": "17:30",
+          "format": "poster",
+          "room": "1F MARINERIA",
+          "venueName": "Industry & Trade Center",
+          "coordinates": {
+            "lat": 35.447016,
+            "lng": 139.645698
+          }
+        },
+        {
+          "day": "2026-12-09",
+          "startTime": "09:00",
+          "endTime": "11:00",
+          "format": "oral",
+          "room": "B102 (B1F)",
+          "venueName": "Industry & Trade Center",
+          "coordinates": {
+            "lat": 35.447016,
+            "lng": 139.645698
+          }
+        },
+        {
+          "day": "2026-12-09",
+          "startTime": "13:00",
+          "endTime": "15:00",
+          "format": "oral",
+          "room": "B102 (B1F)",
+          "venueName": "Industry & Trade Center",
+          "coordinates": {
+            "lat": 35.447016,
+            "lng": 139.645698
+          }
+        },
+        {
+          "day": "2026-12-09",
+          "startTime": "15:30",
+          "endTime": "17:30",
+          "format": "oral",
+          "room": "B102 (B1F)",
+          "venueName": "Industry & Trade Center",
+          "coordinates": {
+            "lat": 35.447016,
+            "lng": 139.645698
+          }
+        }
+      ]
+    },
+    {
+      "code": "D-2",
+      "track": "D",
+      "trackName": "Biotechnology, Medicine, and Wearable Devices",
+      "title": "WISED 2026: Wearable and Implantable Sensors and Electrochemical Devices",
+      "titleKo": "WISED 2026: 웨어러블·이식형 센서 및 전기화학 디바이스",
+      "keywords": [
+        "wearable sensors",
+        "implantable sensors",
+        "electrochemical devices",
+        "biosensors"
+      ],
+      "sessions": [
+        {
+          "day": "2026-12-08",
+          "startTime": "09:00",
+          "endTime": "11:00",
+          "format": "oral",
+          "room": "Room 603+604",
+          "venueName": "Kyosai Kaikan",
+          "coordinates": {
+            "lat": 35.449408,
+            "lng": 139.639124
+          }
+        },
+        {
+          "day": "2026-12-08",
+          "startTime": "13:00",
+          "endTime": "15:00",
+          "format": "oral",
+          "room": "Room 603+604",
+          "venueName": "Kyosai Kaikan",
+          "coordinates": {
+            "lat": 35.449408,
+            "lng": 139.639124
+          }
+        },
+        {
+          "day": "2026-12-08",
+          "startTime": "15:30",
+          "endTime": "17:30",
+          "format": "oral",
+          "room": "Room 603+604",
+          "venueName": "Kyosai Kaikan",
+          "coordinates": {
+            "lat": 35.449408,
+            "lng": 139.639124
+          }
+        },
+        {
+          "day": "2026-12-09",
+          "startTime": "09:00",
+          "endTime": "11:00",
+          "format": "poster",
+          "room": "1F MARINERIA",
+          "venueName": "Industry & Trade Center",
+          "coordinates": {
+            "lat": 35.447016,
+            "lng": 139.645698
+          }
+        },
+        {
+          "day": "2026-12-09",
+          "startTime": "13:00",
+          "endTime": "15:00",
+          "format": "oral",
+          "room": "Room 603+604",
+          "venueName": "Kyosai Kaikan",
+          "coordinates": {
+            "lat": 35.449408,
+            "lng": 139.639124
+          }
+        },
+        {
+          "day": "2026-12-09",
+          "startTime": "15:30",
+          "endTime": "17:30",
+          "format": "oral",
+          "room": "Room 603+604",
+          "venueName": "Kyosai Kaikan",
+          "coordinates": {
+            "lat": 35.449408,
+            "lng": 139.639124
+          }
+        }
+      ]
+    },
+    {
+      "code": "D-3",
+      "track": "D",
+      "trackName": "Biotechnology, Medicine, and Wearable Devices",
+      "title": "Organic Iontronics - Aiming Towards Energy, Environment & Biodevices for Sustainable Society-",
+      "titleKo": "유기 이온트로닉스: 지속가능 사회를 위한 에너지·환경·바이오 디바이스",
+      "keywords": [
+        "organic iontronics",
+        "ion transport",
+        "energy",
+        "biodevices"
+      ],
+      "sessions": [
+        {
+          "day": "2026-12-07",
+          "startTime": "13:00",
+          "endTime": "15:00",
+          "format": "oral",
+          "room": "302 (3F)",
+          "venueName": "Industry & Trade Center",
+          "coordinates": {
+            "lat": 35.447016,
+            "lng": 139.645698
+          }
+        },
+        {
+          "day": "2026-12-07",
+          "startTime": "15:30",
+          "endTime": "17:30",
+          "format": "oral",
+          "room": "302 (3F)",
+          "venueName": "Industry & Trade Center",
+          "coordinates": {
+            "lat": 35.447016,
+            "lng": 139.645698
+          }
+        },
+        {
+          "day": "2026-12-08",
+          "startTime": "09:00",
+          "endTime": "11:00",
+          "format": "oral",
+          "room": "302 (3F)",
+          "venueName": "Industry & Trade Center",
+          "coordinates": {
+            "lat": 35.447016,
+            "lng": 139.645698
+          }
+        }
+      ]
+    },
+    {
+      "code": "D-4",
+      "track": "D",
+      "trackName": "Biotechnology, Medicine, and Wearable Devices",
+      "title": "Nano-biotechnologies on Interfaces",
+      "titleKo": "계면에서의 나노바이오기술",
+      "keywords": [
+        "nanobiotechnology",
+        "interfaces",
+        "biomaterials"
+      ],
+      "sessions": [
+        {
+          "day": "2026-12-07",
+          "startTime": "09:00",
+          "endTime": "11:00",
+          "format": "oral",
+          "room": "Room 401",
+          "venueName": "Kyosai Kaikan",
+          "coordinates": {
+            "lat": 35.449408,
+            "lng": 139.639124
+          }
+        },
+        {
+          "day": "2026-12-07",
+          "startTime": "13:00",
+          "endTime": "15:00",
+          "format": "oral",
+          "room": "Room 401",
+          "venueName": "Kyosai Kaikan",
+          "coordinates": {
+            "lat": 35.449408,
+            "lng": 139.639124
+          }
+        },
+        {
+          "day": "2026-12-07",
+          "startTime": "15:30",
+          "endTime": "17:30",
+          "format": "oral",
+          "room": "Room 401",
+          "venueName": "Kyosai Kaikan",
+          "coordinates": {
+            "lat": 35.449408,
+            "lng": 139.639124
+          }
+        },
+        {
+          "day": "2026-12-08",
+          "startTime": "09:00",
+          "endTime": "11:00",
+          "format": "poster",
+          "room": "1F MARINERIA",
+          "venueName": "Industry & Trade Center",
+          "coordinates": {
+            "lat": 35.447016,
+            "lng": 139.645698
+          }
+        },
+        {
+          "day": "2026-12-08",
+          "startTime": "13:00",
+          "endTime": "15:00",
+          "format": "oral",
+          "room": "Room 401",
+          "venueName": "Kyosai Kaikan",
+          "coordinates": {
+            "lat": 35.449408,
+            "lng": 139.639124
+          }
+        }
+      ]
+    },
+    {
+      "code": "E-1",
+      "track": "E",
+      "trackName": "Processes and Social Implementation",
+      "title": "Metal Processing and Functions",
+      "titleKo": "금속 가공과 기능",
+      "keywords": [
+        "metals",
+        "metal processing",
+        "mechanical and functional properties"
+      ],
+      "sessions": [
+        {
+          "day": "2026-12-08",
+          "startTime": "17:30",
+          "endTime": "19:30",
+          "format": "poster",
+          "room": "1F MARINERIA",
+          "venueName": "Industry & Trade Center",
+          "coordinates": {
+            "lat": 35.447016,
+            "lng": 139.645698
+          }
+        },
+        {
+          "day": "2026-12-09",
+          "startTime": "09:00",
+          "endTime": "11:00",
+          "format": "oral",
+          "room": "Room 401",
+          "venueName": "Kyosai Kaikan",
+          "coordinates": {
+            "lat": 35.449408,
+            "lng": 139.639124
+          }
+        },
+        {
+          "day": "2026-12-09",
+          "startTime": "13:00",
+          "endTime": "15:00",
+          "format": "oral",
+          "room": "Room 401",
+          "venueName": "Kyosai Kaikan",
+          "coordinates": {
+            "lat": 35.449408,
+            "lng": 139.639124
+          }
+        },
+        {
+          "day": "2026-12-09",
+          "startTime": "15:30",
+          "endTime": "17:30",
+          "format": "oral",
+          "room": "Room 401",
+          "venueName": "Kyosai Kaikan",
+          "coordinates": {
+            "lat": 35.449408,
+            "lng": 139.639124
+          }
+        }
+      ]
+    },
+    {
+      "code": "E-2",
+      "track": "E",
+      "trackName": "Processes and Social Implementation",
+      "title": "Frontier of Nano-Materials Based on Advanced Plasma Technologies",
+      "titleKo": "첨단 플라즈마 기술 기반 나노재료의 최전선",
+      "keywords": [
+        "plasma processing",
+        "nanomaterials",
+        "nanoparticles"
+      ],
+      "sessions": [
+        {
+          "day": "2026-12-07",
+          "startTime": "13:00",
+          "endTime": "15:00",
+          "format": "oral",
+          "room": "Room 7",
+          "venueName": "Y-Port Memorial Hall",
+          "coordinates": {
+            "lat": 35.447648,
+            "lng": 139.641359
+          }
+        },
+        {
+          "day": "2026-12-07",
+          "startTime": "15:00",
+          "endTime": "17:30",
+          "format": "oral",
+          "room": "Room 7",
+          "venueName": "Y-Port Memorial Hall",
+          "coordinates": {
+            "lat": 35.447648,
+            "lng": 139.641359
+          }
+        },
+        {
+          "day": "2026-12-07",
+          "startTime": "17:30",
+          "endTime": "19:30",
+          "format": "poster",
+          "room": "1F MARINERIA",
+          "venueName": "Industry & Trade Center",
+          "coordinates": {
+            "lat": 35.447016,
+            "lng": 139.645698
+          }
+        }
+      ]
+    },
+    {
+      "code": "E-3",
+      "track": "E",
+      "trackName": "Processes and Social Implementation",
+      "title": "Green Processing of Nanomaterials for a Sustainable Society",
+      "titleKo": "지속가능 사회를 위한 나노재료의 그린 프로세싱",
+      "keywords": [
+        "green processing",
+        "nanomaterials",
+        "sustainability"
+      ],
+      "sessions": [
+        {
+          "day": "2026-12-07",
+          "startTime": "09:00",
+          "endTime": "11:00",
+          "format": "oral",
+          "room": "Room 603+604",
+          "venueName": "Kyosai Kaikan",
+          "coordinates": {
+            "lat": 35.449408,
+            "lng": 139.639124
+          }
+        },
+        {
+          "day": "2026-12-07",
+          "startTime": "13:00",
+          "endTime": "15:15",
+          "format": "oral",
+          "room": "Room 603+604",
+          "venueName": "Kyosai Kaikan",
+          "coordinates": {
+            "lat": 35.449408,
+            "lng": 139.639124
+          }
+        },
+        {
+          "day": "2026-12-07",
+          "startTime": "15:30",
+          "endTime": "17:30",
+          "format": "oral",
+          "room": "Room 603+604",
+          "venueName": "Kyosai Kaikan",
+          "coordinates": {
+            "lat": 35.449408,
+            "lng": 139.639124
+          }
+        },
+        {
+          "day": "2026-12-08",
+          "startTime": "09:00",
+          "endTime": "11:00",
+          "format": "poster",
+          "room": "1F MARINERIA",
+          "venueName": "Industry & Trade Center",
+          "coordinates": {
+            "lat": 35.447016,
+            "lng": 139.645698
+          }
+        }
+      ]
+    },
+    {
+      "code": "E-4",
+      "track": "E",
+      "trackName": "Processes and Social Implementation",
+      "title": "Application Material Research Symposium",
+      "titleKo": "응용 재료 연구 심포지엄",
+      "keywords": [
+        "applied materials research",
+        "materials applications"
+      ],
+      "sessions": [
+        {
+          "day": "2026-12-07",
+          "startTime": "13:00",
+          "endTime": "15:00",
+          "format": "oral",
+          "room": "Room 9",
+          "venueName": "Y-Port Memorial Hall",
+          "coordinates": {
+            "lat": 35.447648,
+            "lng": 139.641359
+          }
+        },
+        {
+          "day": "2026-12-07",
+          "startTime": "15:30",
+          "endTime": "17:30",
+          "format": "oral",
+          "room": "Room 9",
+          "venueName": "Y-Port Memorial Hall",
+          "coordinates": {
+            "lat": 35.447648,
+            "lng": 139.641359
+          }
+        },
+        {
+          "day": "2026-12-08",
+          "startTime": "09:00",
+          "endTime": "11:00",
+          "format": "oral",
+          "room": "Room 9",
+          "venueName": "Y-Port Memorial Hall",
+          "coordinates": {
+            "lat": 35.447648,
+            "lng": 139.641359
+          }
+        },
+        {
+          "day": "2026-12-08",
+          "startTime": "13:00",
+          "endTime": "15:00",
+          "format": "oral",
+          "room": "Room 9",
+          "venueName": "Y-Port Memorial Hall",
+          "coordinates": {
+            "lat": 35.447648,
+            "lng": 139.641359
+          }
+        },
+        {
+          "day": "2026-12-08",
+          "startTime": "15:30",
+          "endTime": "17:30",
+          "format": "poster",
+          "room": "1F MARINERIA",
+          "venueName": "Industry & Trade Center",
+          "coordinates": {
+            "lat": 35.447016,
+            "lng": 139.645698
+          }
+        }
+      ]
+    },
+    {
+      "code": "S",
+      "track": "S",
+      "trackName": "Materials Frontier (Poster)",
+      "title": "Materials Innovation for a Sustainable Future (Poster)",
+      "titleKo": "지속가능한 미래를 위한 소재 혁신 (포스터)",
+      "keywords": [
+        "materials innovation",
+        "sustainability",
+        "poster"
+      ],
+      "sessions": [
+        {
+          "day": "2026-12-07",
+          "startTime": "15:30",
+          "endTime": "17:30",
+          "format": "poster",
+          "room": "1F MARINERIA",
+          "venueName": "Industry & Trade Center",
+          "coordinates": {
+            "lat": 35.447016,
+            "lng": 139.645698
+          }
+        },
+        {
+          "day": "2026-12-09",
+          "startTime": "09:00",
+          "endTime": "11:00",
+          "format": "poster",
+          "room": "1F MARINERIA",
+          "venueName": "Industry & Trade Center",
+          "coordinates": {
+            "lat": 35.447016,
+            "lng": 139.645698
+          }
+        }
+      ]
+    }
+  ]
+}
